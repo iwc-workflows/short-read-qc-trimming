@@ -21,7 +21,7 @@
         {
             "@id": "./",
             "@type": "Dataset",
-            "datePublished": "2026-10-23T12:06:30.025735",
+            "datePublished": "2026-12-16T07:48:25.246190",
             "hasPart": [
                 {
                     "@id": "short-read-quality-control-and-trimming.ga"
@@ -81,7 +81,7 @@
                 "@id": "#galaxy"
             },
             "url": "https://github.com/iwc-workflows/short-read-qc-trimming",
-            "version": "0.7"
+            "version": "0.8"
         },
         {
             "@id": "#galaxy",
@@ -162,7 +162,7 @@
             "conformsTo": {
                 "@id": "https://w3id.org/ro/terms/test#PlanemoEngine"
             },
-            "engineVersion": ">=0.75.47"
+            "engineVersion": ">=0.75.48"
         },
         {
             "@id": "https://w3id.org/ro/terms/test#PlanemoEngine",
